@@ -1,5 +1,3 @@
-# Chunkers
-
 ## Choosing a chunker
 
 | Chunker | Use it for | Limit |
